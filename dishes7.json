@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "keyword": "gaspacho",
+    "name": "Гаспачо",
+    "price": 195,
+    "category": "soup",
+    "kind": "veg",
+    "count": "350 г",
+    "image": "https://plus.unsplash.com/premium_photo-1722427244478-d40cfe83cc9c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 2,
+    "keyword": "mushroom-soup",
+    "name": "Грибной суп",
+    "price": 220,
+    "category": "soup",
+    "kind": "veg",
+    "count": "300 г",
+    "image": "https://images.unsplash.com/photo-1619860859762-0569749bc607?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 3,
+    "keyword": "chicken-soup",
+    "name": "Куриный суп",
+    "price": 240,
+    "category": "soup",
+    "kind": "meat",
+    "count": "350 г",
+    "image": "https://plus.unsplash.com/premium_photo-1664472752075-d5b2b3de0a88?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 4,
+    "keyword": "borscht",
+    "name": "Борщ",
+    "price": 250,
+    "category": "soup",
+    "kind": "meat",
+    "count": "350 г",
+    "image": "https://plus.unsplash.com/premium_photo-1678814482588-578b3a1b71ab?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 5,
+    "keyword": "fish-soup",
+    "name": "Уха",
+    "price": 280,
+    "category": "soup",
+    "kind": "fish",
+    "count": "300 г",
+    "image": "https://images.unsplash.com/photo-1665593998976-d957f2827fe7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 6,
+    "keyword": "salmon-soup",
+    "name": "Сливочный суп с лососем",
+    "price": 320,
+    "category": "soup",
+    "kind": "fish",
+    "count": "320 г",
+    "image": "https://plus.unsplash.com/premium_photo-1700673590238-a0e3a3795ae2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+
+  {
+    "id": 7,
+    "keyword": "vegetable-pasta",
+    "name": "Паста с овощами",
+    "price": 310,
+    "category": "mainDish",
+    "kind": "veg",
+    "count": "280 г",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500"
+  },
+  {
+    "id": 8,
+    "keyword": "vegetable-curry",
+    "name": "Овощное карри с рисом",
+    "price": 330,
+    "category": "mainDish",
+    "kind": "veg",
+    "count": "300 г",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500"
+  },
+  {
+    "id": 9,
+    "keyword": "chicken-cutlet",
+    "name": "Куриная котлета с пюре",
+    "price": 350,
+    "category": "mainDish",
+    "kind": "meat",
+    "count": "320 г",
+    "image": "https://images.unsplash.com/photo-1625938399755-bf44eb6c24c0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 10,
+    "keyword": "beef-steak",
+    "name": "Стейк из говядины",
+    "price": 490,
+    "category": "mainDish",
+    "kind": "meat",
+    "count": "280 г",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500"
+  },
+  {
+    "id": 11,
+    "keyword": "baked-salmon",
+    "name": "Запечённый лосось",
+    "price": 460,
+    "category": "mainDish",
+    "kind": "fish",
+    "count": "250 г",
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500"
+  },
+  {
+    "id": 12,
+    "keyword": "fish-cutlet",
+    "name": "Рыбная котлета с рисом",
+    "price": 370,
+    "category": "mainDish",
+    "kind": "fish",
+    "count": "300 г",
+    "image": "https://plus.unsplash.com/premium_photo-1668146932661-2c7e3608ec51?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+
+  {
+    "id": 13,
+    "keyword": "greek-salad",
+    "name": "Греческий салат",
+    "price": 250,
+    "category": "salad",
+    "kind": "veg",
+    "count": "220 г",
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500"
+  },
+  {
+    "id": 14,
+    "keyword": "vegetable-salad",
+    "name": "Овощной салат",
+    "price": 190,
+    "category": "salad",
+    "kind": "veg",
+    "count": "200 г",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500"
+  },
+  {
+    "id": 15,
+    "keyword": "caesar-salad",
+    "name": "Салат Цезарь",
+    "price": 290,
+    "category": "salad",
+    "kind": "meat",
+    "count": "230 г",
+    "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=500"
+  },
+  {
+    "id": 16,
+    "keyword": "beef-salad",
+    "name": "Салат с говядиной",
+    "price": 320,
+    "category": "salad",
+    "kind": "meat",
+    "count": "230 г",
+    "image": "https://images.unsplash.com/photo-1722795713858-cefb3bdf049f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 17,
+    "keyword": "tuna-salad",
+    "name": "Салат с тунцом",
+    "price": 310,
+    "category": "salad",
+    "kind": "fish",
+    "count": "220 г",
+    "image": "https://plus.unsplash.com/premium_photo-1693077050641-4b705d5cc616?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 18,
+    "keyword": "avocado-salad",
+    "name": "Салат с авокадо",
+    "price": 270,
+    "category": "salad",
+    "kind": "veg",
+    "count": "210 г",
+    "image": "https://plus.unsplash.com/premium_photo-1663127133999-dee9dfa00ddc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+
+  {
+    "id": 19,
+    "keyword": "orange-juice",
+    "name": "Апельсиновый сок",
+    "price": 150,
+    "category": "drink",
+    "kind": "cold",
+    "count": "250 мл",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500"
+  },
+  {
+    "id": 20,
+    "keyword": "lemonade",
+    "name": "Домашний лимонад",
+    "price": 130,
+    "category": "drink",
+    "kind": "cold",
+    "count": "300 мл",
+    "image": "https://plus.unsplash.com/premium_photo-1664391804722-cb3f2d439d7f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 21,
+    "keyword": "berry-smoothie",
+    "name": "Ягодный смузи",
+    "price": 190,
+    "category": "drink",
+    "kind": "cold",
+    "count": "250 мл",
+    "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=500"
+  },
+  {
+    "id": 22,
+    "keyword": "tea",
+    "name": "Чёрный чай",
+    "price": 90,
+    "category": "drink",
+    "kind": "hot",
+    "count": "250 мл",
+    "image": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 23,
+    "keyword": "coffee",
+    "name": "Американо",
+    "price": 120,
+    "category": "drink",
+    "kind": "hot",
+    "count": "200 мл",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+  },
+  {
+    "id": 24,
+    "keyword": "cappuccino",
+    "name": "Капучино",
+    "price": 170,
+    "category": "drink",
+    "kind": "hot",
+    "count": "250 мл",
+    "image": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=500"
+  },
+
+  {
+    "id": 25,
+    "keyword": "cookie",
+    "name": "Овсяное печенье",
+    "price": 90,
+    "category": "dessert",
+    "kind": "small",
+    "count": "80 г",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500"
+  },
+  {
+    "id": 26,
+    "keyword": "brownie",
+    "name": "Шоколадный брауни",
+    "price": 140,
+    "category": "dessert",
+    "kind": "small",
+    "count": "100 г",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500"
+  },
+  {
+    "id": 27,
+    "keyword": "cheesecake",
+    "name": "Чизкейк",
+    "price": 190,
+    "category": "dessert",
+    "kind": "medium",
+    "count": "150 г",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=500"
+  },
+  {
+    "id": 28,
+    "keyword": "tiramisu",
+    "name": "Тирамису",
+    "price": 210,
+    "category": "dessert",
+    "kind": "medium",
+    "count": "160 г",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500"
+  },
+  {
+    "id": 29,
+    "keyword": "fruit-bowl",
+    "name": "Фруктовая тарелка",
+    "price": 250,
+    "category": "dessert",
+    "kind": "large",
+    "count": "300 г",
+    "image": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=500"
+  },
+  {
+    "id": 30,
+    "keyword": "panna-cotta",
+    "name": "Панна-котта",
+    "price": 180,
+    "category": "dessert",
+    "kind": "small",
+    "count": "120 г",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500"
+  }
+]
