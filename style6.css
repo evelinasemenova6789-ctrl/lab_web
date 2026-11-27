@@ -1,0 +1,133 @@
+﻿:root {
+  --accent: tomato;
+  --dark-accent: #d94326;
+  --bg-cream: #faf9f6;
+  --text-dark: #111111;
+  --text-muted: #666666;
+  --white: #ffffff;
+  --gray-light: #f1eee9;
+  --gray-border: #e2e2e2;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--gray-border);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  flex-shrink: 0;
+}
+
+.header-container {
+  width: min(1180px, calc(100% - 40px));
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo-text {
+  color: var(--text-dark);
+  font-family: 'Comfortaa', cursive, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.main-nav a {
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: tomato;
+}
+
+.wrapper {
+  width: min(1000px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.main-footer {
+  padding: 22px 20px;
+  background: #111111;
+  color: #ffffff;
+  text-align: left;
+  flex-shrink: 0;
+}
+
+.main-footer p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.main-footer a {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .header-container {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .logo {
+    text-align: center;
+    width: 100%;
+  }
+
+  .logo-text {
+    text-align: center;
+  }
+
+  .main-nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .main-nav a {
+    font-size: 18px;
+  }
+}
