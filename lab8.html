@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmelad — Собрать ланч</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style8.css">
+    <link rel="stylesheet" href="lab8.css">
+    <link rel="stylesheet" href="print8.css" media="print">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo"><span class="logo-text">Marmelad</span></div>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="lab8.html" class="active">Собрать ланч</a>
+                <a href="order8.html">Оформить заказ</a>
+                <a href="index.html#about">О нас</a>
+                <a href="index.html#advantages">Преимущества</a>
+                <a href="index.html#popular">Меню</a>
+                <a href="index.html#feedback">Обратная связь</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lunch-main-content">
+        <div class="wrapper">
+
+            <section class="variants-section">
+                <h2>Доступные варианты ланчей</h2>
+                <div class="variants-grid">
+                    <article class="variant-card">
+                        <h3>Ланч №1</h3>
+                        <div class="variant-dishes">
+                            <div class="variant-dish"><span>🍲</span><b>Суп</b></div>
+                            <div class="variant-dish"><span>🍝</span><b>Главное блюдо</b></div>
+                            <div class="variant-dish"><span>🥗</span><b>Салат</b></div>
+                            <div class="variant-dish"><span>🥤</span><b>Напиток</b></div>
+                        </div>
+                        <p class="dessert-info">🍰 Десерт можно добавить отдельно к любому ланчу.</p>
+                    </article>
+                    <article class="variant-card">
+                        <h3>Ланч №2</h3>
+                        <div class="variant-dishes">
+                            <div class="variant-dish"><span>🍲</span><b>Суп</b></div>
+                            <div class="variant-dish"><span>🍝</span><b>Главное блюдо</b></div>
+                            <div class="variant-dish"><span>🥤</span><b>Напиток</b></div>
+                        </div>
+                        <p class="dessert-info">🍰 Десерт можно добавить отдельно к любому ланчу.</p>
+                    </article>
+                    <article class="variant-card">
+                        <h3>Ланч №3</h3>
+                        <div class="variant-dishes">
+                            <div class="variant-dish"><span>🍲</span><b>Суп</b></div>
+                            <div class="variant-dish"><span>🥗</span><b>Салат</b></div>
+                            <div class="variant-dish"><span>🥤</span><b>Напиток</b></div>
+                        </div>
+                        <p class="dessert-info">🍰 Десерт можно добавить отдельно к любому ланчу.</p>
+                    </article>
+                    <article class="variant-card">
+                        <h3>Ланч №4</h3>
+                        <div class="variant-dishes">
+                            <div class="variant-dish"><span>🍝</span><b>Главное блюдо</b></div>
+                            <div class="variant-dish"><span>🥗</span><b>Салат</b></div>
+                            <div class="variant-dish"><span>🥤</span><b>Напиток</b></div>
+                        </div>
+                        <p class="dessert-info">🍰 Десерт можно добавить отдельно к любому ланчу.</p>
+                    </article>
+                    <article class="variant-card">
+                        <h3>Ланч №5</h3>
+                        <div class="variant-dishes">
+                            <div class="variant-dish"><span>🍝</span><b>Главное блюдо</b></div>
+                            <div class="variant-dish"><span>🥤</span><b>Напиток</b></div>
+                        </div>
+                        <p class="dessert-info">🍰 Десерт можно добавить отдельно к любому ланчу.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section data-category="soup">
+                <h2>🍲 Выберите суп</h2>
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                    <button type="button" class="filter-btn" data-filter="meat">Мясные</button>
+                    <button type="button" class="filter-btn" data-filter="veg">Овощные</button>
+                </div>
+                <div class="dishes-grid" id="grid-soup"></div>
+            </section>
+
+            <section data-category="mainDish">
+                <h2>🍝 Выберите главное блюдо</h2>
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                    <button type="button" class="filter-btn" data-filter="meat">Мясные</button>
+                    <button type="button" class="filter-btn" data-filter="veg">Овощные</button>
+                </div>
+                <div class="dishes-grid" id="grid-mainDish"></div>
+            </section>
+
+            <section data-category="salad">
+                <h2>🥗 Выберите салат</h2>
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                    <button type="button" class="filter-btn" data-filter="meat">С мясом</button>
+                    <button type="button" class="filter-btn" data-filter="veg">Овощные</button>
+                </div>
+                <div class="dishes-grid" id="grid-salad"></div>
+            </section>
+
+            <section data-category="drink">
+                <h2>🥤 Выберите напиток</h2>
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                    <button type="button" class="filter-btn" data-filter="cold">Холодные</button>
+                </div>
+                <div class="dishes-grid" id="grid-drink"></div>
+            </section>
+
+            <section data-category="dessert">
+                <h2>🍰 Десерт (по желанию)</h2>
+                <div class="filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                </div>
+                <div class="dishes-grid" id="grid-dessert"></div>
+            </section>
+
+        </div>
+        <div class="checkout-panel" id="checkout-panel" hidden>
+            <div class="checkout-panel-inner">
+                <p class="checkout-total">Ваш заказ: <b id="checkout-total">0 ₽</b></p>
+                <a href="order8.html" id="checkout-link" class="checkout-link disabled" aria-disabled="true">Перейти к оформлению</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
+        </div>
+    </footer>
+
+    <script src="dishes8.js"></script>
+    <script src="common8.js"></script>
+    <script src="order8.js"></script>
+    <script src="render8.js"></script>
+</body>
+</html>

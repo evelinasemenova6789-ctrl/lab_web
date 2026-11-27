@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmelad — Оформить заказ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style8.css">
+    <link rel="stylesheet" href="lab8.css">
+    <link rel="stylesheet" href="print8.css" media="print">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo"><span class="logo-text">Marmelad</span></div>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="lab8.html">Собрать ланч</a>
+                <a href="order8.html" class="active">Оформить заказ</a>
+                <a href="index.html#about">О нас</a>
+                <a href="index.html#advantages">Преимущества</a>
+                <a href="index.html#popular">Меню</a>
+                <a href="index.html#feedback">Обратная связь</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="lunch-main-content">
+        <div class="wrapper">
+            <section class="order-composition">
+                <h2>Состав заказа</h2>
+                <p class="empty-order-message" id="empty-message" hidden>
+                    Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу
+                    <a href="lab8.html">Собрать ланч</a>.
+                </p>
+                <div class="dishes-grid" id="order-dishes"></div>
+            </section>
+        </div>
+    </main>
+
+    <div class="order-wrapper">
+        <section class="order-section">
+            <h2 class="order-main-title">Оформление заказа</h2>
+            <form class="lunch-form" id="order-form">
+                <div class="order-flex-container">
+                    <div class="order-column">
+                        <h3>Ваш заказ</h3>
+                        <div id="order-summary" class="order-summary"></div>
+                        <div class="field-group">
+                            <label for="order-comment">Комментарии к заказу</label>
+                            <textarea id="order-comment" name="comment" rows="4"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="order-column">
+                        <h3>Ваши данные</h3>
+                        <div class="field-group">
+                            <label for="user-name">Имя</label>
+                            <input type="text" id="user-name" name="full_name" required>
+                        </div>
+                        <div class="field-group">
+                            <label for="user-email">Email</label>
+                            <input type="email" id="user-email" name="email" required>
+                        </div>
+                        <label class="radio-container">
+                            <input type="checkbox" id="user-subscribe" name="subscribe" checked>
+                            Получать информацию о скидках и акциях
+                        </label>
+                        <div class="field-group">
+                            <label for="user-phone">Номер телефона</label>
+                            <input type="tel" id="user-phone" name="phone" required>
+                        </div>
+                        <div class="field-group">
+                            <label for="user-address">Адрес доставки</label>
+                            <input type="text" id="user-address" name="delivery_address" required>
+                            <span class="input-note">Доставка осуществляется только по Москве</span>
+                        </div>
+
+                        <fieldset class="delivery-time-fieldset">
+                            <legend>Время доставки:</legend>
+                            <label class="radio-container">
+                                <input type="radio" name="delivery_type" value="now" checked>
+                                Как можно скорее
+                            </label>
+                            <label class="radio-container">
+                                <input type="radio" name="delivery_type" value="by_time">
+                                К указанному времени
+                            </label>
+                        </fieldset>
+
+                        <div class="field-group" id="delivery-time-group" hidden>
+                            <label for="delivery-time">Укажите время доставки</label>
+                            <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
+                            <span class="input-note">Доступное время доставки с 7:00 до 23:00</span>
+                        </div>
+
+                        <div class="form-action-buttons">
+                            <button type="reset" class="btn-secondary">Сбросить</button>
+                            <button type="submit" class="btn-primary" id="submit-btn">Отправить</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
+        </div>
+    </footer>
+
+    <script src="dishes8.js"></script>
+    <script src="common8.js"></script>
+    <script src="checkout8.js"></script>
+</body>
+</html>
