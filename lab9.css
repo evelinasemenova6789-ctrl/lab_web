@@ -1,0 +1,281 @@
+.orders-status {
+    font-size: 16px;
+}
+
+.orders-status a {
+    color: tomato;
+    font-weight: 700;
+}
+
+.orders-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px #00000012;
+}
+
+.orders-table {
+    width: 100%;
+    min-width: 780px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 14px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.orders-table th {
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.orders-table td.col-composition {
+    text-align: left;
+}
+
+.orders-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.orders-table tbody tr:hover {
+    background: #faf9f6;
+}
+
+.order-actions {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #111;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.icon-btn:hover {
+    background: #f1eee9;
+    color: tomato;
+}
+
+.icon-btn.danger:hover {
+    color: #c62020;
+}
+
+.icon-btn:focus-visible,
+.modal-close:focus-visible,
+.modal-btn:focus-visible {
+    outline: 2px solid tomato;
+    outline-offset: 2px;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.modal-window {
+    display: flex;
+    flex-direction: column;
+    width: min(560px, 100%);
+    max-height: calc(100vh - 40px);
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    outline: none;
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px 14px;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.modal-close {
+    padding: 0 4px;
+    border: 0;
+    background: transparent;
+    color: #555;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: tomato;
+}
+
+.modal-body {
+    padding: 16px 24px;
+    overflow-y: auto;
+}
+
+.modal-content,
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modal-section-title {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.info-row,
+.form-row {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.info-row {
+    align-items: start;
+}
+
+.info-value {
+    overflow-wrap: anywhere;
+}
+
+.modal-text {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.modal-total {
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.modal-question {
+    font-size: 15px;
+    padding: 8px 0;
+}
+
+.edit-input,
+.edit-textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    background: #fff;
+    font: 14px 'Nunito', sans-serif;
+}
+
+.edit-textarea {
+    resize: vertical;
+}
+
+.edit-input:disabled {
+    background: #f1eee9;
+    color: #888;
+}
+
+.radio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 14px 24px 20px;
+    border-top: 1px solid #e2e2e2;
+}
+
+.modal-btn {
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 10px;
+    background: #f1eee9;
+    color: #111;
+    font: 700 15px 'Nunito', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.modal-btn:hover {
+    background: #e4e0d9;
+}
+
+.modal-btn.success {
+    background: #2e9e4f;
+    color: #fff;
+}
+
+.modal-btn.success:hover {
+    background: #25813f;
+}
+
+.modal-btn.danger {
+    background: #c62020;
+    color: #fff;
+}
+
+.modal-btn.danger:hover {
+    background: #a31a1a;
+}
+
+.modal-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .info-row,
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
